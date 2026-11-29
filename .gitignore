@@ -16,3 +16,5 @@ dist/
 docs/internal
 
 *.md
+
+!/.github/README.md
