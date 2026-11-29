@@ -41,5 +41,5 @@ def test_delete_requires_known_provider_id(runner, runpod_http, gpu, database_pa
     result = runner.invoke(cli, ["rm", str(gpu.id), "--yes"])
 
     assert result.exit_code == 1
-    assert f"Check gripper-{gpu.id} in the runpod console." in result.stderr
+    assert f"Search for {gpu.id} in the runpod console." in result.stderr
     runpod_http.assert_not_called()
