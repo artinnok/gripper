@@ -17,4 +17,4 @@ docs/internal
 
 *.md
 
-!/.github/README.md
+!/README.md
