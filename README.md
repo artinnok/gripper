@@ -1,18 +1,27 @@
 <p align="center">
-  <img src=".github/assets/gripper.png" alt="gripper" width="104" height="104">
+  <img src=".github/assets/gripper.png" alt="gripper" width="224">
 </p>
 
-Rent a GPU from your terminal, set a time limit, and connect over SSH. Gripper deletes the GPU when its time runs out, or on the next launch if the app is closed.
+<p align="center"><strong>Rent cloud GPUs from your terminal.</strong></p>
 
 ## Install with Homebrew
 
 ```sh
 brew tap artinnok/gripper https://github.com/artinnok/gripper.git
+
 brew install artinnok/gripper/gripper
+```
+
+## First run
+
+```sh
 gripper
 ```
 
-On first launch, enter your provider’s API key and choose an SSH key. Press `a` to rent a GPU and `s` to connect.
+Enter your provider’s API key and choose an SSH key.
+
+- Press `a` to rent a GPU and set its time limit. Gripper deletes expired GPUs while open and on startup.
+- Press `s` to connect over SSH.
 
 ## Supported providers
 
